@@ -17,3 +17,4 @@ variable "sub1_name" {
   description = "Name tag for subnet 1"
   type        = string
 }
+# main diff 1
